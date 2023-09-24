@@ -1,8 +1,8 @@
 #
 
-## Basics
+# Basics
 
-## Parameters and Queries
+# Parameters and Queries
 
 # Single operations
 
