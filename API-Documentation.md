@@ -37,3 +37,10 @@ public async Task<object> ExecuteSlashCommand(SocketSlashCommand command)
 ```
 This function have object return type. You can return an object with the message which type it is IMessage, RestInteractionMessage or RestUserMessage.
 This is mainly to save the message that the bot sent to the database and be able to easily identify it later.
+
+In this case:
+
+```csharp
+RestInteractionMessage msg = await command.GetOriginalResponseAsync();
+return msg;
+```
