@@ -12,3 +12,5 @@
 * [Users](https://github.com/LuklaB96/DiscordPluginAPI/wiki/API-Documentation#users)
 * [Reactions](https://github.com/LuklaB96/DiscordPluginAPI/wiki/API-Documentation#reactions)
 * [Modals](https://github.com/LuklaB96/DiscordPluginAPI/wiki/API-Documentation#modals)
+
+## Database
