@@ -20,6 +20,4 @@
 
 ## Update
 
-## Select
-
 ## Delete
