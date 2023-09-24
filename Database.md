@@ -2,7 +2,9 @@
 
 # Basics
 
-# Parameters and Queries
+## Creating tables
+
+## Parameters and Queries
 
 # Single operations
 
