@@ -49,22 +49,22 @@ return msg;
 The IPluginMessages interface implementation:
 
 ```csharp
-public Task<Task> MessageBulkDeleted(IReadOnlyCollection<Cacheable<IMessage, ulong>> messages, Cacheable<IMessageChannel, ulong> channel)
+public async Task<Task> MessageBulkDeleted(IReadOnlyCollection<Cacheable<IMessage, ulong>> messages, Cacheable<IMessageChannel, ulong> channel)
 {
     throw new NotImplementedException();
 }
 
-public Task<Task> MessageDeleted(Cacheable<IMessage, ulong> message, Cacheable<IMessageChannel, ulong> channel)
+public async Task<Task> MessageDeleted(Cacheable<IMessage, ulong> message, Cacheable<IMessageChannel, ulong> channel)
 {
     throw new NotImplementedException();
 }
 
-public Task<Task> MessageReceived(SocketMessage message)
+public async Task<Task> MessageReceived(SocketMessage message)
 {
     throw new NotImplementedException();
 }
 
-public Task<Task> MessageUpdated(Cacheable<IMessage, ulong> messageOld, SocketMessage messageNew, ISocketMessageChannel channel)
+public async Task<Task> MessageUpdated(Cacheable<IMessage, ulong> messageOld, SocketMessage messageNew, ISocketMessageChannel channel)
 {
     throw new NotImplementedException();
 }
@@ -93,17 +93,17 @@ And that's it, each plugin uses an interface that implements the Name variable. 
 The IPluginChannels implementation:
 
 ```csharp
-public Task<Task> ChannelCreated(SocketChannel channel)
+public async Task<Task> ChannelCreated(SocketChannel channel)
 {
     throw new NotImplementedException();
 }
 
-public Task<Task> ChannelDestroyed(SocketChannel channel)
+public async Task<Task> ChannelDestroyed(SocketChannel channel)
 {
     throw new NotImplementedException();
 }
 
-public Task<Task> ChannelUpdated(SocketChannel channelOld, SocketChannel channelNew)
+public async Task<Task> ChannelUpdated(SocketChannel channelOld, SocketChannel channelNew)
 {
     throw new NotImplementedException();
 }
@@ -116,11 +116,11 @@ More information [here](https://discordnet.dev/api/Discord.WebSocket.SocketChann
 The IPluginUsers implementation:
 
 ```csharp
-public Task<Task> OnUserVoiceStateUpdated(SocketUser user, SocketVoiceState oldState, SocketVoiceState newState)
+public async Task<Task> OnUserVoiceStateUpdated(SocketUser user, SocketVoiceState oldState, SocketVoiceState newState)
 {
     throw new NotImplementedException();
 }
-public Task<Task> UserJoinedGuild(SocketGuildUser user)
+public async Task<Task> UserJoinedGuild(SocketGuildUser user)
 {
     throw new NotImplementedException();
 }
@@ -133,21 +133,21 @@ More information [here](https://discordnet.dev/api/Discord.WebSocket.SocketUser.
 The IPluginReactions implementation:
 
 ```csharp
-public Task<Task> HandleReactionsRemovedForEmote(Cacheable<IUserMessage, ulong> message, Cacheable<IMessageChannel, ulong> channel, IEmote emote)
+public async Task<Task> HandleReactionsRemovedForEmote(Cacheable<IUserMessage, ulong> message, Cacheable<IMessageChannel, ulong> channel, IEmote emote)
 {
     throw new NotImplementedException();
 }
-public Task<Task> ReactionAdded(IUserMessage message, Cacheable<IMessageChannel, ulong> channel, SocketReaction reaction)
-{
-    throw new NotImplementedException();
-}
-
-public Task<Task> ReactionRemoved(IUserMessage message, Cacheable<IMessageChannel, ulong> channel, SocketReaction reaction)
+public async Task<Task> ReactionAdded(IUserMessage message, Cacheable<IMessageChannel, ulong> channel, SocketReaction reaction)
 {
     throw new NotImplementedException();
 }
 
-public Task<Task> ReactionsCleared(IUserMessage message, Cacheable<IMessageChannel, ulong> channel)
+public async Task<Task> ReactionRemoved(IUserMessage message, Cacheable<IMessageChannel, ulong> channel, SocketReaction reaction)
+{
+    throw new NotImplementedException();
+}
+
+public async Task<Task> ReactionsCleared(IUserMessage message, Cacheable<IMessageChannel, ulong> channel)
 {
     throw new NotImplementedException();
 }
@@ -161,7 +161,7 @@ The IPluginModals implementation:
 
 ```csharp
 public ModalBuilder[] ModalBuilders => throw new NotImplementedException();
-public Task<Task> ModalSubmitted(SocketModal modal)
+public async Task<Task> ModalSubmitted(SocketModal modal)
 {
     throw new NotImplementedException();
 }
