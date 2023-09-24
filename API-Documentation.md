@@ -110,3 +110,47 @@ public Task<Task> ChannelUpdated(SocketChannel channelOld, SocketChannel channel
 ```
 
 More information [here](https://discordnet.dev/api/Discord.WebSocket.SocketChannel.html)
+
+## Users
+
+The IPluginUsers implementation:
+
+```csharp
+public Task<Task> OnUserVoiceStateUpdated(SocketUser user, SocketVoiceState oldState, SocketVoiceState newState)
+{
+    throw new NotImplementedException();
+}
+public Task<Task> UserJoinedGuild(SocketGuildUser user)
+{
+    throw new NotImplementedException();
+}
+```
+
+More information [here](https://discordnet.dev/api/Discord.WebSocket.SocketUser.html)
+
+## Reactions
+
+The IPluginReactions implementation:
+
+```csharp
+public Task<Task> HandleReactionsRemovedForEmote(Cacheable<IUserMessage, ulong> message, Cacheable<IMessageChannel, ulong> channel, IEmote emote)
+{
+    throw new NotImplementedException();
+}
+public Task<Task> ReactionAdded(IUserMessage message, Cacheable<IMessageChannel, ulong> channel, SocketReaction reaction)
+{
+    throw new NotImplementedException();
+}
+
+public Task<Task> ReactionRemoved(IUserMessage message, Cacheable<IMessageChannel, ulong> channel, SocketReaction reaction)
+{
+    throw new NotImplementedException();
+}
+
+public Task<Task> ReactionsCleared(IUserMessage message, Cacheable<IMessageChannel, ulong> channel)
+{
+    throw new NotImplementedException();
+}
+```
+
+More information [here](https://discordnet.dev/api/Discord.WebSocket.SocketReaction.html)
