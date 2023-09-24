@@ -6,3 +6,4 @@
 
 ## API Documentation
 * [Slash commands](https://github.com/LuklaB96/DiscordPluginAPI/wiki/API-Documentation#slash-commands)
+* [Messages](https://github.com/LuklaB96/DiscordPluginAPI/wiki/API-Documentation#messages)
