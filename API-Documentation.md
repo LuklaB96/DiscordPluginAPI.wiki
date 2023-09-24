@@ -45,3 +45,28 @@ RestInteractionMessage msg = await command.GetOriginalResponseAsync();
 return msg;
 ```
 ## Messages
+
+The IPluginMessages interface applies here:
+
+```csharp
+public Task<Task> MessageBulkDeleted(IReadOnlyCollection<Cacheable<IMessage, ulong>> messages, Cacheable<IMessageChannel, ulong> channel)
+{
+    throw new NotImplementedException();
+}
+
+public Task<Task> MessageDeleted(Cacheable<IMessage, ulong> message, Cacheable<IMessageChannel, ulong> channel)
+{
+    throw new NotImplementedException();
+}
+
+public Task<Task> MessageReceived(SocketMessage message)
+{
+    throw new NotImplementedException();
+}
+
+public Task<Task> MessageUpdated(Cacheable<IMessage, ulong> messageOld, SocketMessage messageNew, ISocketMessageChannel channel)
+{
+    throw new NotImplementedException();
+}
+```
+This is a simple implementation exactly the same as Discord.net. More information [here](https://discordnet.dev/api/Discord.WebSocket.SocketMessage.html)
