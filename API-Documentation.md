@@ -72,3 +72,18 @@ public Task<Task> MessageUpdated(Cacheable<IMessage, ulong> messageOld, SocketMe
 This is a simple implementation exactly the same as Discord.net. More information [here](https://discordnet.dev/api/Discord.WebSocket.SocketMessage.html)
 
 ## Components
+
+The client will not send information about a component if it is not directly identified with our plugin.
+
+Let's create a basic button for example:
+
+```csharp
+var builder = new ComponentBuilder().WithButton("Button", "custom-id",ButtonStyle.Success);
+```
+In order for the client to correctly identify this button, we need to use a prefix system. At the beginning of the custom ID of our button, we add a prefix in the form of the name of our plugin and an underscore:
+
+```csharp
+string customComponentId = $"{Name}_custom-id";
+var builder = new ComponentBuilder().WithButton("Button", customComponentId, ButtonStyle.Success);
+```
+And that's it, each plugin uses an interface that implements the Name variable. This feature may be removed someday.
