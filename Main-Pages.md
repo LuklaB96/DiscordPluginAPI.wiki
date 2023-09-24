@@ -133,6 +133,6 @@ namespace ExamplePlugin
     }
 }
 ```
-
+For more information go to [API Documentation](https://github.com/LuklaB96/DiscordPluginAPI/wiki#api-documentation)
 
 
