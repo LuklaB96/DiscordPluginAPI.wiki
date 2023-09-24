@@ -46,7 +46,7 @@ return msg;
 ```
 ## Messages
 
-The IPluginMessages interface applies here:
+The IPluginMessages interface implementation:
 
 ```csharp
 public Task<Task> MessageBulkDeleted(IReadOnlyCollection<Cacheable<IMessage, ulong>> messages, Cacheable<IMessageChannel, ulong> channel)
@@ -70,3 +70,5 @@ public Task<Task> MessageUpdated(Cacheable<IMessage, ulong> messageOld, SocketMe
 }
 ```
 This is a simple implementation exactly the same as Discord.net. More information [here](https://discordnet.dev/api/Discord.WebSocket.SocketMessage.html)
+
+## Components
