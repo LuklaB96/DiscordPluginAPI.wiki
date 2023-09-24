@@ -1,3 +1,39 @@
 #
 
 ## Slash commands
+
+To be able to handle commands, we need to implement the IPluginCommands interface, which looks like this:\
+
+```csharp
+public async Task<object> UserCommandExecuted(SocketUserCommand command)
+{
+    throw new NotImplementedException();
+}
+public async Task<object> ExecuteSlashCommand(SocketSlashCommand command)
+{
+    throw new NotImplementedException();
+}
+public async Task<object> MessageCommandExecuted(SocketMessageCommand command)
+{
+    throw new NotImplementedException();
+}
+```
+Let's just focus on the ExecuteSlashCommand function, our client knows in advance which command belongs to our plugin. There is nothing special here, working with previously created commands is practically the same as in the Discord.Net documentation:
+
+```csharp
+public async Task<object> ExecuteSlashCommand(SocketSlashCommand command)
+{
+    string commandName = command.Data.Name;
+    if(commandName == "ping")
+    {
+        await command.RespondAsync("pong!",ephemeral: true);
+    }
+    else if(commandName == "hello")
+    {
+        await command.RespondAsync("world!",ephemeral: true);
+    }
+    return null;
+}
+```
+This function have object return type. You can return an object with the message which type it is IMessage, RestInteractionMessage or RestUserMessage.
+This is mainly to save the message that the bot sent to the database and be able to easily identify it later.
