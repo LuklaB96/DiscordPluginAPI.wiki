@@ -1,8 +1,10 @@
 #
 
-# Basic operations
+## Basics
 
 ## Parameters and Queries
+
+# Single operations
 
 ## Insert
 
