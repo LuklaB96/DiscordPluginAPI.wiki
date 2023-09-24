@@ -1,3 +1,3 @@
 #
 
-## Commands
+## Slash commands
