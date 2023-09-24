@@ -1,0 +1,8 @@
+#
+
+## Main Pages
+* [Minimum requirements](https://github.com/LuklaB96/DiscordPluginAPI/wiki/Main-Pages#minimum-requirements)
+* [First plugin](https://github.com/LuklaB96/DiscordPluginAPI/wiki/Main-Pages#first-plugin)
+
+## API Documentation
+* [Slash commands](https://github.com/LuklaB96/DiscordPluginAPI/wiki/API-Documentation#slash-commands)
