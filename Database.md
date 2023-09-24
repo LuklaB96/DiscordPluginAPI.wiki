@@ -4,7 +4,9 @@
 
 ## Creating tables
 
-## Parameters and Queries
+## Parameters
+
+## Queries
 
 # Single operations
 
