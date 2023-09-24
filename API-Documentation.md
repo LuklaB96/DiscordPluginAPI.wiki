@@ -87,3 +87,26 @@ string customComponentId = $"{Name}_custom-id";
 var builder = new ComponentBuilder().WithButton("Button", customComponentId, ButtonStyle.Success);
 ```
 And that's it, each plugin uses an interface that implements the Name variable. This feature may be removed someday.
+
+## Channels
+
+The IPluginChannels implementation:
+
+```csharp
+public Task<Task> ChannelCreated(SocketChannel channel)
+{
+    throw new NotImplementedException();
+}
+
+public Task<Task> ChannelDestroyed(SocketChannel channel)
+{
+    throw new NotImplementedException();
+}
+
+public Task<Task> ChannelUpdated(SocketChannel channelOld, SocketChannel channelNew)
+{
+    throw new NotImplementedException();
+}
+```
+
+More information [here](https://discordnet.dev/api/Discord.WebSocket.SocketChannel.html)
