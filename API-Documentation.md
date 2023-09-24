@@ -44,3 +44,4 @@ In this case:
 RestInteractionMessage msg = await command.GetOriginalResponseAsync();
 return msg;
 ```
+## Messages
