@@ -154,3 +154,17 @@ public Task<Task> ReactionsCleared(IUserMessage message, Cacheable<IMessageChann
 ```
 
 More information [here](https://discordnet.dev/api/Discord.WebSocket.SocketReaction.html)
+
+## Modals
+(Not fully implemented yet)
+The IPluginModals implementation:
+
+```csharp
+public ModalBuilder[] ModalBuilders => throw new NotImplementedException();
+public Task<Task> ModalSubmitted(SocketModal modal)
+{
+    throw new NotImplementedException();
+}
+```
+
+More information [here](https://discordnet.dev/api/Discord.WebSocket.SocketModal.html)
