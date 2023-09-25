@@ -29,8 +29,8 @@ The above solution was created with name conflicts in mind. The name of our plug
 ## Parameters
 
 Each query is protected against [sql injection](https://learn.microsoft.com/en-us/dotnet/standard/data/sqlite/parameters). This forces us to bind the parameters using the functionality built into SQLite. This is made easier by the QueryParametersBuilder class, let's look at this example query:
-```mysql
-INSERT INTO #messages (message_id, user_id, created_at) VALUES (@MessageId, @UserId, @CreatedAt)
+```csharp
+string query = "INSERT INTO #messages (message_id, user_id, created_at) VALUES (@MessageId, @UserId, @CreatedAt)";
 ```
 
 Now we need to bind these parameters to the values @MessadeId, @UserId, @CreatedAt:
