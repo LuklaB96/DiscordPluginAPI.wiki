@@ -14,3 +14,8 @@
 * [Modals](https://github.com/LuklaB96/DiscordPluginAPI/wiki/API-Documentation#modals)
 
 ## Database
+* [Basics](https://github.com/LuklaB96/DiscordPluginAPI/wiki/Database#basics)
+* [Creating tables](https://github.com/LuklaB96/DiscordPluginAPI/wiki/Database#creating-tables)
+* [Parameters](https://github.com/LuklaB96/DiscordPluginAPI/wiki/Database#parameters)
+* [Queries](https://github.com/LuklaB96/DiscordPluginAPI/wiki/Database#queries)
+* [Transactions](https://github.com/LuklaB96/DiscordPluginAPI/wiki/Database#transactions)
